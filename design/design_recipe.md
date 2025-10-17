@@ -123,7 +123,7 @@ Menu adds multiple dishes to dishes property using #add_dish
 menu = Menu()
 
 pizza = Dish("Pizza", 900)
-pasta = Dish("Pasta" 800)
+pasta = Dish("Pasta", 800)
 
 menu.add_dish(pizza)
 menu.add_dish(pasta)
@@ -136,12 +136,12 @@ Menu gets dish using using #get_dish
 menu = Menu()
 
 pizza = Dish("Pizza", 900)
-pasta = Dish("Pasta" 800)
+pasta = Dish("Pasta", 800)
 
 menu.add_dish(pizza)
 menu.add_dish(pasta)
 
-menu.get_menu("Pizza") == pizza
+menu.get_dish("Pizza") == pizza
 
 
 # Order
@@ -265,7 +265,7 @@ mock_dish.dish.return_value = "mock_dish"
 menu.add_dish(mock_dish)
 menu.add_dish(mock_dish2)
 
-menu.get_menu("mock_dish") == mock_dish
+menu.get_dish("mock_dish") == mock_dish
 
 
 # Order
